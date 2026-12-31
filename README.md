@@ -7,6 +7,9 @@ A monochrome **Windows 11 Fluent Design System** theme for Spicetify / Spotify D
 > **NOTICE:** This is a vibecoded project made primarily for personal use.
 >
 > This theme is provided as-is, with no guarantee of compatibility across future Spotify or Spicetify versions or continuous maintenance. Any issues that arise may or may not be fixed.
+<img width="1918" height="1003" alt="image" src="https://github.com/user-attachments/assets/187e7950-85c8-4edb-a1a8-cb6985dddf4a" />
+<img width="1918" height="1002" alt="image" src="https://github.com/user-attachments/assets/405c22a5-f415-4efd-b172-a9690767173e" />
+<img width="1915" height="1008" alt="image" src="https://github.com/user-attachments/assets/9b6943ca-a6f5-4f85-884a-ef6103854d2f" />
 
 ---
 
