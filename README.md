@@ -76,7 +76,7 @@ allowuntested: true
 
 ## Features & Shortcuts
 
-- **Dark / Light Mode Toggle:** Click the **Sun / Moon** icon in the top-right action bar.
+- **Dark / Light Mode Toggle:** Click the **Sun / Moon** icon in the top-right action bar. Right click allows you to select see through or Solid background.
 - **Reload & Clear Cached RAM:** **Double-click** (or **`Ctrl+Click`**) the **Spotify** logo in the top-left titlebar.
 - **Jump to Album:** Click the album artwork on the bottom-left of the Now Playing bar.
 - **NPV Ambience:** Subtle album-art ambient glow behind the Now Playing View sidebar.
