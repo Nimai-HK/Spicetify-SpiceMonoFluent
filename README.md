@@ -92,6 +92,7 @@ Most users won't need to touch these, but you can customize behavior live via th
 ```javascript
 // Use solid Windows 11 colors if you are not using a transparency/Mica tool
 SpiceMonoFluent.set("fluent", "mica", false);
+// note this can already be done in the theme toggle, right click the theme toggle, and choose the solid background option.
 
 // Reset all theme settings to defaults
 SpiceMonoFluent.reset();
