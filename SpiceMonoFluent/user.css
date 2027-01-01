@@ -795,6 +795,11 @@ body[data-fluent-sidebar="collapsed"] #Desktop_LeftSidebar_Id [data-encore-id="l
 }
 
 .Root__right-sidebar-fauxMainViewEnd, .Root__right-sidebar-fauxMainViewEnd > * { display: none !important; }
+/* Remove Spotify's ::after rounded-corner cutout mask inside the right sidebar - the most annoying to fix*/
+.Root__right-sidebar aside#Desktop_PanelContainer_Id > div::after {
+  content: none !important;
+  display: none !important;
+}
 
 /* Keep outer right-sidebar overflow visible so the -8px left resize handle stays grabbable */
 .Root__right-sidebar { position: relative !important; background: transparent !important; border: none !important; border-radius: 0 !important; box-shadow: none !important; overflow: visible !important; }
