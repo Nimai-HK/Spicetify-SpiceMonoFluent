@@ -7,9 +7,8 @@ A monochrome **Windows 11 Fluent Design System** theme for Spicetify / Spotify D
 > **NOTICE:** This is a vibecoded project made primarily for personal use.
 >
 > This theme is provided as-is, with no guarantee of compatibility across future Spotify or Spicetify versions or continuous maintenance. Any issues that arise may or may not be fixed.
-<img width="1918" height="1003" alt="image" src="https://github.com/user-attachments/assets/187e7950-85c8-4edb-a1a8-cb6985dddf4a" />
-<img width="1918" height="1002" alt="image" src="https://github.com/user-attachments/assets/405c22a5-f415-4efd-b172-a9690767173e" />
-<img width="1915" height="1008" alt="image" src="https://github.com/user-attachments/assets/9b6943ca-a6f5-4f85-884a-ef6103854d2f" />
+
+<img src="https://github.com/user-attachments/assets/187e7950-85c8-4edb-a1a8-cb6985dddf4a" width="200"> <img src="https://github.com/user-attachments/assets/405c22a5-f415-4efd-b172-a9690767173e" width="200"> <img src="https://github.com/user-attachments/assets/de624594-0c9e-4b83-a2fd-0fda88de93ad" width="200"> <img src="https://github.com/user-attachments/assets/b97c5d99-fe82-47d9-9fa6-b228b0dd248c" width="200"> <img src="https://github.com/user-attachments/assets/a1705133-9cb7-47e2-b915-3b39d30673ea" width="200"> <img src="https://github.com/user-attachments/assets/23ee216a-2589-4061-824d-d79eed826abe" width="200"> <img src="https://github.com/user-attachments/assets/7e338c26-f447-441d-a33f-a90ace2c7c75" width="200"> <img src="https://github.com/user-attachments/assets/f0bd80f9-237b-413c-a5a3-2124104f1754" width="200">
 
 ---
 
