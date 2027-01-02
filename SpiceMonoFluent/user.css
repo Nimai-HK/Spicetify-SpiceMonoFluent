@@ -60,7 +60,7 @@ html.fluent-mono {
   --fds-control-stroke-secondary: rgba(255, 255, 255, 0.08);
   --fds-control-strong-stroke-default: rgba(255, 255, 255, 0.22);
   --fds-surface-stroke-default: rgba(255, 255, 255, 0.095);
-  --fds-focus-stroke-outer: #ffffff;
+  --fds-focus-stroke-outer: rgba(255, 255, 255, 0);
   --fds-focus-stroke-inner: rgba(0, 0, 0, 0.7);
 
   --fds-slider-track: rgba(255, 255, 255, 0.2);
@@ -368,21 +368,21 @@ html.fluent-custom-motion .Root__main-view [data-testid="play-button"]:active > 
 }
 
 /* Commit-synced directional WinUI 3 page entrance */
+/* Commit-synced directional WinUI 3 page entrance (including Home) */
 html.fluent-page-motion #main-view[data-fluent-page-phase="in"] main > section,
-html.fluent-page-motion #main-view[data-fluent-page-phase="in"] main > div > section {
+html.fluent-page-motion #main-view[data-fluent-page-phase="in"] main > div > section,
+html.fluent-page-motion #main-view[data-fluent-page-phase="in"] main [data-testid="home-page"] {
   animation: fluentPageEnter 240ms var(--fds-motion-entrance) both;
 }
 html.fluent-page-motion #main-view[data-fluent-page-phase="in"][data-fluent-page-dir="back"] main > section,
-html.fluent-page-motion #main-view[data-fluent-page-phase="in"][data-fluent-page-dir="back"] main > div > section {
+html.fluent-page-motion #main-view[data-fluent-page-phase="in"][data-fluent-page-dir="back"] main > div > section,
+html.fluent-page-motion #main-view[data-fluent-page-phase="in"][data-fluent-page-dir="back"] main [data-testid="home-page"] {
   animation: fluentPageBack 227ms var(--fds-motion-entrance) both;
 }
 html.fluent-page-motion #main-view[data-fluent-page-phase="in"][data-fluent-page-dir="forward"] main > section,
-html.fluent-page-motion #main-view[data-fluent-page-phase="in"][data-fluent-page-dir="forward"] main > div > section {
+html.fluent-page-motion #main-view[data-fluent-page-phase="in"][data-fluent-page-dir="forward"] main > div > section,
+html.fluent-page-motion #main-view[data-fluent-page-phase="in"][data-fluent-page-dir="forward"] main [data-testid="home-page"] {
   animation: fluentPageForward 227ms var(--fds-motion-entrance) both;
-}
-html.fluent-page-motion body[data-fluent-route="home"] #main-view[data-fluent-page-phase="in"] main > section,
-html.fluent-page-motion body[data-fluent-route="home"] #main-view[data-fluent-page-phase="in"] main > div > section {
-  animation: fluentHomeEnter 185ms var(--fds-motion-entrance) both;
 }
 
 /* Right-sidebar pane switch glide (NPV <-> Queue <-> Listening activity) */
@@ -795,12 +795,11 @@ body[data-fluent-sidebar="collapsed"] #Desktop_LeftSidebar_Id [data-encore-id="l
 }
 
 .Root__right-sidebar-fauxMainViewEnd, .Root__right-sidebar-fauxMainViewEnd > * { display: none !important; }
-/* Remove Spotify's ::after rounded-corner cutout mask inside the right sidebar - the most annoying to fix*/
+/* Remove Spotify's ::after rounded-corner cutout mask inside the right sidebar - this was super annoying to fix.*/
 .Root__right-sidebar aside#Desktop_PanelContainer_Id > div::after {
   content: none !important;
   display: none !important;
 }
-
 /* Keep outer right-sidebar overflow visible so the -8px left resize handle stays grabbable */
 .Root__right-sidebar { position: relative !important; background: transparent !important; border: none !important; border-radius: 0 !important; box-shadow: none !important; overflow: visible !important; }
 .Root__right-sidebar .Root__right-sidebar-peekContent { overflow: hidden !important; }
